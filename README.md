@@ -48,7 +48,7 @@ Sou **Teu Nome**, construo aplicações web com IA integrada e sistemas multi-ag
 <p align="center">
   <img src="https://img.shields.io/badge/REACT-20232a?style=for-the-badge&logo=react&logoColor=61dafb" />
   <img src="https://img.shields.io/badge/NEXT.JS-000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/PYTHON-35495e?style=for-the-badge&logo=python&logoColor=4fc08d" />
+  <img src="https://img.shields.io/badge/CSS-35495e?style=for-the-badge&logo=css&logoColor=4fc08d" />
   <img src="https://img.shields.io/badge/NUXT-00c58e?style=for-the-badge&logo=nuxtdotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/SVELTE-ff3e00?style=for-the-badge&logo=svelte&logoColor=white" />
   <img src="https://img.shields.io/badge/TYPESCRIPT-3178c6?style=for-the-badge&logo=typescript&logoColor=white" />
@@ -59,8 +59,8 @@ Sou **Teu Nome**, construo aplicações web com IA integrada e sistemas multi-ag
 ### Backend
 <p align="center">
   <img src="https://img.shields.io/badge/LARAVEL-ff2d20?style=for-the-badge&logo=laravel&logoColor=white" />
-  <img src="https://img.shields.io/badge/LIVEWIRE-fb70a9?style=for-the-badge&logo=livewire&logoColor=white" />
-  <img src="https://img.shields.io/badge/.NET-512bd4?style=for-the-badge&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/PYTHON-fb70a9?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/DJANGO-512bd4?style=for-the-badge&logo=django&logoColor=white" />
   <img src="https://img.shields.io/badge/NODE.JS-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/NESTJS-e0234e?style=for-the-badge&logo=nestjs&logoColor=white" />
   <img src="https://img.shields.io
