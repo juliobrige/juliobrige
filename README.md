@@ -10,33 +10,35 @@
 ```
 
 ---
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,100:1d4ed8&height=220&section=header&text=Teu%20Nome&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Cibersegurança%20%26%20criptografia&descAlignY=58&descSize=16" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:00ff41&height=220&section=header&text=JULIO%20BENJAMIM%20B&fontSize=40&fontColor=00ff41&animation=fadeIn&fontAlignY=38&desc=%3E_%20root%40juliobrige%3A~%23%20whoami&descAlignY=58&descSize=16&descColor=ffffff" />
 </p>
 
 <p align="center">
-  <a href="https://teusite.com"><img src="https://img.shields.io/badge/🚀_TEUSITE.COM-111827?style=for-the-badge" /></a>
-  <a href="https://linkedin.com/in/teuuser"><img src="https://img.shields.io/badge/LINKEDIN-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=500&lines=Desenvolvedor+Web;Python+%7C+Django+%7C+Node.js;React+%7C+Vue+%7C+TypeScript;Kali+Linux+User" />
 </p>
 
 <p align="center">
-  <a href="https://youtube.com/@teucanal"><img src="https://img.shields.io/badge/YOUTUBE-555?style=for-the-badge&logo=youtube&logoColor=white" /></a>
-  <a href="#"><img src="https://img.shields.io/badge/TEU-CANAL-dc2626?style=for-the-badge" /></a>
-  <a href="#"><img src="https://img.shields.io/badge/G_GOOGLE_DEV-4285f4?style=for-the-badge&logo=google&logoColor=white" /></a>
+  <a href="https://juliobrige.github.io"><img src="https://img.shields.io/badge/%3E__JULIOBRIGE.GITHUB.IO-000000?style=for-the-badge&logo=gnometerminal&logoColor=00ff41" /></a>
 </p>
 
 <p align="center">
-  <a href="mailto:teu@email.com"><img src="https://img.shields.io/badge/EMAIL-555?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="mailto:teu@email.com"><img src="https://img.shields.io/badge/TEU@EMAIL.COM-c2410c?style=for-the-badge" /></a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=TEUUSER&label=visitas&color=blue&style=flat" />
-  <img src="https://img.shields.io/github/followers/TEUUSER?label=seguidores&style=flat&logo=github" />
+  <img src="https://komarev.com/ghpvc/?username=Juliobrige&label=visitas&color=00ff41&style=flat" />
+  <img src="https://img.shields.io/github/followers/Juliobrige?label=seguidores&color=000000&style=flat&logo=github&logoColor=00ff41" />
 </p>
 
 ---
+
+```bash
+root@juliobrige:~# whoami
+> Julio Benjamim B
+> Desenvolvedor Web Full-Stack
+> Backend: Python, Django, Node.js, Laravel
+> Frontend: React, Vue, TypeScript, Tailwind
+> Sistema: Kali Linux
+
+root@juliobrige:~# status
+> [ONLINE] A construir e a aprender todos os dias...
 
 ## 🧰 Stack
 
