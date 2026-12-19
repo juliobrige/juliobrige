@@ -27,6 +27,7 @@ Sou **Julio Benjamim B**, desenvolvedor web. Trabalho com Python, Django, Node.j
 
 ### Frontend
 <p align="center">
+  <img src="https://img.shields.io/badge/HTML5-e34f26?style=for-the-badge&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/JAVASCRIPT-f7df1e?style=for-the-badge&logo=javascript&logoColor=black" />
   <img src="https://img.shields.io/badge/TYPESCRIPT-3178c6?style=for-the-badge&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/REACT-20232a?style=for-the-badge&logo=react&logoColor=61dafb" />
@@ -39,15 +40,26 @@ Sou **Julio Benjamim B**, desenvolvedor web. Trabalho com Python, Django, Node.j
 <p align="center">
   <img src="https://img.shields.io/badge/PYTHON-3776ab?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/DJANGO-092e20?style=for-the-badge&logo=django&logoColor=white" />
+  <img src="https://img.shields.io/badge/FLASK-000000?style=for-the-badge&logo=flask&logoColor=white" />
   <img src="https://img.shields.io/badge/NODE.JS-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/LARAVEL-ff2d20?style=for-the-badge&logo=laravel&logoColor=white" />
+  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
+</p>
+
+### Base de Dados
+<p align="center">
+  <img src="https://img.shields.io/badge/MYSQL-4479a1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/POSTGRESQL-4169e1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQLITE-003b57?style=for-the-badge&logo=sqlite&logoColor=white" />
+  <img src="https://img.shields.io/badge/MONGODB-47a248?style=for-the-badge&logo=mongodb&logoColor=white" />
 </p>
 
 ### Ferramentas & Sistema
 <p align="center">
+  <img src="https://img.shields.io/badge/LINUX-fcc624?style=for-the-badge&logo=linux&logoColor=black" />
   <img src="https://img.shields.io/badge/KALI_LINUX-557c94?style=for-the-badge&logo=kalilinux&logoColor=white" />
+  <img src="https://img.shields.io/badge/DOCKER-2496ed?style=for-the-badge&logo=docker&logoColor=white" />
   <img src="https://img.shields.io/badge/GIT-f05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
   <img src="https://img.shields.io/badge/VS_CODE-007acc?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
 </p>
-
