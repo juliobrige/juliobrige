@@ -39,7 +39,7 @@ root@juliobrige:~# whoami
 
 root@juliobrige:~# status
 > [ONLINE] A construir e a aprender todos os dias...
-
+___
 ## 🧰 Stack
 
 ### Frontend
