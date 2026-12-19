@@ -38,10 +38,6 @@
 
 ---
 
-## ⚡ Sobre mim
-
-Sou **Teu Nome**, construo aplicações web com IA integrada e sistemas multi-agente.
-
 ## 🧰 Stack
 
 ### Frontend
@@ -62,7 +58,7 @@ Sou **Teu Nome**, construo aplicações web com IA integrada e sistemas multi-ag
   <img src="https://img.shields.io/badge/PYTHON-fb70a9?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/DJANGO-512bd4?style=for-the-badge&logo=django&logoColor=white" />
   <img src="https://img.shields.io/badge/NODE.JS-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/NESTJS-e0234e?style=for-the-badge&logo=nestjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/JAVASCRIPT-e0234e?style=for-the-badge&logo=javascript&logoColor=white" />
   <img src="https://img.shields.io
 
 ---
