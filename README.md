@@ -11,29 +11,36 @@
 
 ---
 
-### 🧠 SYSTEM IDENTITY
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,100:1d4ed8&height=220&section=header&text=Teu%20Nome&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Cibersegurança%20%26%20criptografia&descAlignY=58&descSize=16" />
+</p>
 
-```bash
-whoami && sudo python3 --flask --django --nodejs --postgre --tailwind --hacker-ui
-```
+<p align="center">
+  <a href="https://teusite.com"><img src="https://img.shields.io/badge/🚀_TEUSITE.COM-111827?style=for-the-badge" /></a>
+  <a href="https://linkedin.com/in/teuuser"><img src="https://img.shields.io/badge/LINKEDIN-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+</p>
 
-🧬 Código limpo. Design obscuro. Interface cirúrgica.  
-⚙️ Especialidade: Criar sistemas robustos, APIs inteligentes e interfaces dignas de ficção científica.  
-💾 Experiência real em ambientes de produção.  
+<p align="center">
+  <a href="https://youtube.com/@teucanal"><img src="https://img.shields.io/badge/YOUTUBE-555?style=for-the-badge&logo=youtube&logoColor=white" /></a>
+  <a href="#"><img src="https://img.shields.io/badge/TEU-CANAL-dc2626?style=for-the-badge" /></a>
+  <a href="#"><img src="https://img.shields.io/badge/G_GOOGLE_DEV-4285f4?style=for-the-badge&logo=google&logoColor=white" /></a>
+</p>
+
+<p align="center">
+  <a href="mailto:teu@email.com"><img src="https://img.shields.io/badge/EMAIL-555?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="mailto:teu@email.com"><img src="https://img.shields.io/badge/TEU@EMAIL.COM-c2410c?style=for-the-badge" /></a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=TEUUSER&label=visitas&color=blue&style=flat" />
+  <img src="https://img.shields.io/github/followers/TEUUSER?label=seguidores&style=flat&logo=github" />
+</p>
 
 ---
 
-### 📂 ACTIVE PROJECTS
+## ⚡ Sobre mim
 
-```
-/projects
-├── /password_vault         → Tkinter | Criptografia | SQLite
-├── /online_voting          → Django | PostgreSQL | Autenticação 2FA
-├── /blog_hacker_ui         → HTML | TailwindCSS | Dark Terminal UI
-├── /invisible_call         → História multiversal com IA e segredos
-```
-
----
+Sou **Teu Nome**, construo aplicações web com IA integrada e sistemas multi-agente.
 
 ## 🧰 Stack
 
