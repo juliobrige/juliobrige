@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,100:1d4ed8&height=220&section=header&text=Julio%20Benjamim%20B&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Desenvolvedor%20Web%20%7C%20Python%20%26%20JavaScript&descAlignY=58&descSize=16" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:020617,50:1d4ed8,100:38bdf8&height=240&section=header&text=Julio%20Benjamim%20B&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=40&desc=Desenvolvedor%20Web%20%7C%20Python%20%26%20JavaScript&descAlignY=62&descSize=16" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&width=550&lines=Python+%7C+Django+%7C+Node.js;React+%7C+Vue+%7C+TypeScript;Laravel+%7C+Tailwind+%7C+Bootstrap;Kali+Linux" />
 </p>
 
 <p align="center">
