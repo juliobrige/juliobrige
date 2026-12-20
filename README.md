@@ -20,7 +20,13 @@
 
 ## ⚡ Sobre mim
 
-Sou **Julio Benjamim B**, desenvolvedor web. Trabalho com Python, Django, Node.js e Laravel no backend, e React, Vue e TypeScript no frontend. Também uso Kali Linux.
+Sou **Julio Benjamim B** (`juliobrige`), desenvolvedor web **Full-Stack**, com foco em construir aplicações rápidas, organizadas e fáceis de escalar.
+
+- **Back-end:** Python, Django, Node.js e Laravel (APIs, autenticação e regras de negócio).
+- **Front-end:** React, Vue.js e TypeScript (interfaces responsivas e componentes reutilizáveis).
+- **Ambiente & fluxo:** Kali Linux, Git e organização de projetos ponta a ponta.
+- **Extra:** também trabalho com edição de vídeo e design gráfico, o que ajuda no cuidado visual das interfaces.
+
 
 ---
 
