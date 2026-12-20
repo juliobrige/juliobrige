@@ -19,16 +19,6 @@
 ---
 <img src="assets/sobre-mim-juliobrige.svg" alt="Julio Benjamim B — Telemetry Profile" width="100%" />
 
-## ⚡ Sobre mim
-
-Sou **Julio Benjamim B** (`juliobrige`), desenvolvedor web **Full-Stack**, com foco em construir aplicações rápidas, organizadas e fáceis de escalar.
-
-- **Back-end:** Python, Django, Node.js e Laravel (APIs, autenticação e regras de negócio).
-- **Front-end:** React, Vue.js e TypeScript (interfaces responsivas e componentes reutilizáveis).
-- **Ambiente & fluxo:** Kali Linux, Git e organização de projetos ponta a ponta.
-- **Extra:** também trabalho com edição de vídeo e design gráfico, o que ajuda no cuidado visual das interfaces.
-
-
 ---
 
 ## 🧰 Stack
