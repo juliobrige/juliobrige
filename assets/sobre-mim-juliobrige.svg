@@ -92,15 +92,3 @@
 
   <path d="M30,8 L1146,8 L1192,54 L1192,382 L1158,422 L54,422 L8,376 L8,30 Z" fill="none" stroke="url(#rimGrad)" stroke-width="2.2" />
 </svg>
-
-      <text x="742" y="182" fill="#f472b6" font-weight="700">FRONT-END</text>
-      <text x="742" y="204" fill="#f8fafc">React, Vue.js e TypeScript</text>
-      <text x="742" y="224" fill="#94a3b8" font-size="12">Interfaces responsivas e componentes reutilizáveis</text>
-
-      <text x="742" y="262" fill="#facc15" font-weight="700">AMBIENTE &amp; FLUXO</text>
-      <text x="742" y="284" fill="#f8fafc">Kali Linux, Git e organização ponta a ponta</text>
-    </g>
-  </g>
-
-  <path d="M28,8 L1148,8 L1192,52 L1192,312 L1160,352 L52,352 L8,308 L8,28 Z" fill="none" stroke="url(#rimGrad)" stroke-width="2" />
-</svg>
