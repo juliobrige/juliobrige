@@ -17,7 +17,7 @@
 </p>
 
 ---
-<img src="assets/vice-telemetry.svg" alt="Julio Benjamim B — Telemetry Profile" width="100%" />
+<img src="assets/sobre-mim-juliobrige.svg" alt="Julio Benjamim B — Telemetry Profile" width="100%" />
 
 ## ⚡ Sobre mim
 
