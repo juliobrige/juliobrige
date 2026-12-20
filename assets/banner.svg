@@ -1,1 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <linearGradient id="bgHolo" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05030a" />
+      <stop offset="50%" stop-color="#1a0b2e" />
+      <stop offset="100%" stop-color="#0a192f" />
+    </linearGradient>
+
+    <linearGradient id="holoEdge" x1="0%" y1="0%" x2="200%" y2="100%">
+      <stop offset="0%" stop-color="#f472b6" />
+      <stop offset="25%" stop-color="#fde047" />
+      <stop offset="50%" stop-color="#38bdf8" />
+      <stop offset="75%" stop-color="#c084fc" />
+      <stop offset="100%" stop-color="#f472b6" />
+      <animate attributeName="x1" values="0%;-100%;0%" dur="6s" repeatCount="indefinite" />
+      <animate attributeName="x2" values="200%;100%;200%" dur="6s" repeatCount="indefinite" />
+    </linearGradient>
+
+    <linearGradient id="sunSet" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fde047" />
+      <stop offset="50%" stop-color="#ec4899" />
+      <stop offset="100%" stop-color="#6b21a8" />
+    </linearGradient>
+
+    <clipPath id="cardMask">
+      <rect x="4" y="4" width="1192" height="312" rx="20" />
+    </clipPath>
+
+    <style>
+      .glitch {
+        animation: glitchAnim 4s infinite;
+      }
+      @keyframes glitchAnim {
+        0%, 92%, 100% { transform: translate(0, 0); opacity: 1; }
+        93% { transform: translate(-3px, 1px); opacity: 0.85; }
+        95% { transform: translate(3px, -1px); opacity: 0.9; }
+        97% { transform: translate(-2px, 0); opacity: 0.8; }
+      }
+
+      .scanBar {
+        animation: scanY 4.5s ease-in-out infinite;
+      }
+      @keyframes scanY {
+        0%, 100% { transform: translateY(0px); opacity: 0.15; }
+        50% { transform: translateY(290px); opacity: 0.65; }
+      }
+
+      .spinRing {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: spin 14s linear infinite;
+      }
+      @keyframes spin {
+        to { transform: rotate(360deg); }
+      }
+
+      .blinkLed {
+        animation: led 1.2s step-end infinite;
+      }
+      @keyframes led {
+        50% { opacity: 0.2; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardMask)">
+    <!-- Fundo -->
+    <rect width="1200" height="320" fill="url(#bgHolo)" />
+
+    <!-- Sol / Emblema rotativo à direita -->
+    <circle cx="965" cy="160" r="118" fill="none" stroke="url(#holoEdge)" stroke-width="2" stroke-dasharray="14 10" class="spinRing" />
+    <circle cx="965" cy="160" r="88" fill="url(#sunSet)" fill-opacity="0.22" />
+    <text x="965" y="152" text-anchor="middle" fill="#ffffff" font-family="Impact, Arial Black, sans-serif" font-size="42" letter-spacing="2">
+      DEV
+    </text>
+    <text x="965" y="182" text-anchor="middle" fill="#fde047" font-family="Consolas, monospace" font-size="15" font-weight="700" letter-spacing="3">
+      VI · 2026
+    </text>
+
+    <!-- Linha de laser vertical (scanner do crachá) -->
+    <rect x="0" y="12" width="1200" height="3" fill="#38bdf8" class="scanBar" />
+
+    <!-- Divisória esquerda tipo ticket -->
+    <line x1="760" y1="24" x2="760" y2="296" stroke="#ffffff" stroke-opacity="0.18" stroke-dasharray="6 8" stroke-width="2" />
+
+    <!-- Cabeçalho do crachá -->
+    <circle cx="62" cy="52" r="5.5" fill="#4ade80" class="blinkLed" />
+    <text x="76" y="57" fill="#86efac" font-family="Consolas, monospace" font-size="13" letter-spacing="2">
+      ACCESS GRANTED // LEVEL: FULL-STACK
+    </text>
+
+    <!-- Nome com efeito Glitch discreto -->
+    <text x="58" y="146" fill="#ec4899" font-family="Impact, Arial Black, sans-serif" font-size="80" letter-spacing="2" opacity="0.55" transform="translate(-3, 2)">
+      JULIO BRIGE
+    </text>
+    <text x="58" y="146" fill="#38bdf8" font-family="Impact, Arial Black, sans-serif" font-size="80" letter-spacing="2" opacity="0.55" transform="translate(3, -2)">
+      JULIO BRIGE
+    </text>
+    <text x="58" y="146" fill="#ffffff" font-family="Impact, Arial Black, sans-serif" font-size="80" letter-spacing="2" class="glitch">
+      JULIO BRIGE
+    </text>
+
+    <!-- Stack em linha de código -->
+    <text x="60" y="196" fill="#fde047" font-family="Consolas, monospace" font-size="18" font-weight="700">
+      PYTHON · DJANGO · NODE.JS · LARAVEL · REACT · VUE · TS
+    </text>
+
+    <!-- Rodapé + Código de barras fake -->
+    <text x="60" y="256" fill="#cbd5e1" font-family="Consolas, monospace" font-size="15">
+      ID: @juliobrige  |  juliobrige.github.io
+    </text>
+    <text x="60" y="280" fill="#94a3b8" font-family="Consolas, monospace" font-size="12.5">
+      KALI LINUX · GIT · DOCKER · UI/UX
+    </text>
+
+    <!-- Código de barras decorativo -->
+    <g fill="#f8fafc" opacity="0.75">
+      <rect x="520" y="236" width="4" height="44" />
+      <rect x="528" y="236" width="2" height="44" />
+      <rect x="534" y="236" width="6" height="44" />
+      <rect x="544" y="236" width="2" height="44" />
+      <rect x="550" y="236" width="5" height="44" />
+      <rect x="560" y="236" width="3" height="44" />
+      <rect x="568" y="236" width="7" height="44" />
+      <rect x="580" y="236" width="2" height="44" />
+      <rect x="586" y="236" width="5" height="44" />
+      <rect x="596" y="236" width="3" height="44" />
+      <rect x="604" y="236" width="8" height="44" />
+      <rect x="616" y="236" width="2" height="44" />
+      <rect x="622" y="236" width="5" height="44" />
+      <rect x="632" y="236" width="4" height="44" />
+      <rect x="640" y="236" width="2" height="44" />
+      <rect x="646" y="236" width="6" height="44" />
+      <rect x="658" y="236" width="3" height="44" />
+      <rect x="666" y="236" width="5" height="44" />
+      <rect x="676" y="236" width="2" height="44" />
+      <rect x="682" y="236" width="7" height="44" />
+      <rect x="694" y="236" width="4" height="44" />
+      <rect x="702" y="236" width="2" height="44" />
+      <rect x="708" y="236" width="6" height="44" />
+    </g>
+  </g>
+
+  <!-- Borda holográfica animada -->
+  <rect x="4" y="4" width="1192" height="312" rx="20" fill="none" stroke="url(#holoEdge)" stroke-width="2.5" />
+</svg>
 
