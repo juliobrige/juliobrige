@@ -1,5 +1,6 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:020617,50:1d4ed8,100:38bdf8&height=240&section=header&text=Julio%20Benjamim%20B&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=40&desc=Desenvolvedor%20Web%20%7C%20Python%20%26%20JavaScript&descAlignY=62&descSize=16" width="100%" />
+  <img src="assets/banner.svg" alt="Julio Brige — Full-Stack Developer" width="100%" />
+
 </p>
 
 <p align="center">
