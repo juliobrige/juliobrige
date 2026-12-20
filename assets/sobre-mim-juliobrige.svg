@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430">
   <defs>
     <radialGradient id="bgRad" cx="20%" cy="15%" r="88%">
       <stop offset="0%" stop-color="#240838" />
@@ -12,13 +12,13 @@
       <stop offset="100%" stop-color="#facc15" />
     </linearGradient>
 
-    <pattern id="techGrid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1" />
-      <circle cx="0" cy="0" r="1" fill="#f472b6" fill-opacity="0.18" />
+    <pattern id="techGrid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1" />
+      <circle cx="0" cy="0" r="1.1" fill="#f472b6" fill-opacity="0.2" />
     </pattern>
 
     <clipPath id="mainClip">
-      <path d="M28,8 L1148,8 L1192,52 L1192,312 L1160,352 L52,352 L8,308 L8,28 Z" />
+      <path d="M30,8 L1146,8 L1192,54 L1192,382 L1158,422 L54,422 L8,376 L8,30 Z" />
     </clipPath>
 
     <style>
@@ -33,53 +33,65 @@
   </defs>
 
   <g clip-path="url(#mainClip)">
-    <rect width="1200" height="360" fill="url(#bgRad)" />
-    <rect width="1200" height="360" fill="url(#techGrid)" />
+    <rect width="1200" height="430" fill="url(#bgRad)" />
+    <rect width="1200" height="430" fill="url(#techGrid)" />
 
     <!-- Topo -->
-    <rect x="0" y="0" width="1200" height="44" fill="#0d071c" fill-opacity="0.92" />
-    <line x1="0" y1="44" x2="1200" y2="44" stroke="#ffffff" stroke-opacity="0.12" />
-    <circle cx="38" cy="22" r="5" fill="#22d3ee" class="pulse" />
-    <text x="54" y="27" fill="#e2e8f0" font-family="Consolas, monospace" font-size="12.5" letter-spacing="2.5">
+    <rect x="0" y="0" width="1200" height="52" fill="#0d071c" fill-opacity="0.92" />
+    <line x1="0" y1="52" x2="1200" y2="52" stroke="#ffffff" stroke-opacity="0.12" />
+    <circle cx="42" cy="26" r="5.5" fill="#22d3ee" class="pulse" />
+    <text x="60" y="31" fill="#e2e8f0" font-family="Consolas, monospace" font-size="14" letter-spacing="2.5">
       SYS.PROFILE // @JULIOBRIGE
     </text>
-    <text x="1158" y="27" text-anchor="end" fill="#facc15" font-family="Consolas, monospace" font-size="12.5" letter-spacing="2">
+    <text x="1154" y="31" text-anchor="end" fill="#facc15" font-family="Consolas, monospace" font-size="14" letter-spacing="2">
       FULL-STACK WEB
     </text>
 
     <!-- Esquerda: Resumo -->
-    <text x="42" y="96" fill="#ffffff" font-family="Impact, Arial Black, sans-serif" font-size="44" letter-spacing="1.2">
+    <text x="44" y="116" fill="#ffffff" font-family="Impact, Arial Black, sans-serif" font-size="54" letter-spacing="1.4">
       JULIO BENJAMIM B
     </text>
-    <text x="42" y="134" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="16">
+    <text x="44" y="158" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="18.5">
       Desenvolvedor web Full-Stack, com foco em construir aplicações
     </text>
-    <text x="42" y="160" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="16">
+    <text x="44" y="186" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="18.5">
       rápidas, organizadas e simples de escalar.
     </text>
 
-    <rect x="42" y="192" width="640" height="106" rx="10" fill="#0c071a" fill-opacity="0.85" stroke="#f472b6" stroke-opacity="0.35" />
-    <text x="62" y="222" fill="#f472b6" font-family="Consolas, monospace" font-size="13" font-weight="700">
+    <rect x="44" y="220" width="636" height="128" rx="12" fill="#0c071a" fill-opacity="0.86" stroke="#f472b6" stroke-opacity="0.38" />
+    <text x="68" y="254" fill="#f472b6" font-family="Consolas, monospace" font-size="14.5" font-weight="700">
       EXTRA // VÍDEO &amp; DESIGN
     </text>
-    <text x="62" y="248" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="14.5">
+    <text x="68" y="286" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="17">
       Também trabalho com edição de vídeo e design gráfico,
     </text>
-    <text x="62" y="272" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="14.5">
+    <text x="68" y="314" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="17">
       o que ajuda no cuidado visual das interfaces.
     </text>
 
-    <text x="42" y="328" fill="#94a3b8" font-family="Consolas, monospace" font-size="12.5">
+    <text x="44" y="392" fill="#94a3b8" font-family="Consolas, monospace" font-size="14.5">
       github.com/juliobrige
     </text>
 
     <!-- Direita: Stack & Fluxo -->
-    <line x1="714" y1="70" x2="714" y2="332" stroke="#ffffff" stroke-opacity="0.12" />
+    <line x1="712" y1="78" x2="712" y2="400" stroke="#ffffff" stroke-opacity="0.12" />
 
-    <g font-family="Consolas, monospace" font-size="13">
-      <text x="742" y="102" fill="#22d3ee" font-weight="700">BACK-END</text>
-      <text x="742" y="124" fill="#f8fafc">Python, Django, Node.js e Laravel</text>
-      <text x="742" y="144" fill="#94a3b8" font-size="12">APIs, autenticação e regras de negócio</text>
+    <g font-family="Consolas, monospace" font-size="15">
+      <text x="742" y="114" fill="#22d3ee" font-weight="700">BACK-END</text>
+      <text x="742" y="140" fill="#f8fafc" font-size="16">Python, Django, Node.js e Laravel</text>
+      <text x="742" y="164" fill="#94a3b8" font-size="13.5">APIs, autenticação e regras de negócio</text>
+
+      <text x="742" y="210" fill="#f472b6" font-weight="700">FRONT-END</text>
+      <text x="742" y="236" fill="#f8fafc" font-size="16">React, Vue.js e TypeScript</text>
+      <text x="742" y="260" fill="#94a3b8" font-size="13.5">Interfaces responsivas e componentes reutilizáveis</text>
+
+      <text x="742" y="306" fill="#facc15" font-weight="700">AMBIENTE &amp; FLUXO</text>
+      <text x="742" y="332" fill="#f8fafc" font-size="16">Kali Linux, Git e organização ponta a ponta</text>
+    </g>
+  </g>
+
+  <path d="M30,8 L1146,8 L1192,54 L1192,382 L1158,422 L54,422 L8,376 L8,30 Z" fill="none" stroke="url(#rimGrad)" stroke-width="2.2" />
+</svg>
 
       <text x="742" y="182" fill="#f472b6" font-weight="700">FRONT-END</text>
       <text x="742" y="204" fill="#f8fafc">React, Vue.js e TypeScript</text>
